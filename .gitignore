@@ -1,0 +1,18 @@
+/target
+/inputs
+/**/*.rs.bk
+/**/*.log
+/**/*.tmp
+/**/*.old
+/**/*.swp
+
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Cargo
+Cargo.lock  # Uncomment if this is a library, not a binary
